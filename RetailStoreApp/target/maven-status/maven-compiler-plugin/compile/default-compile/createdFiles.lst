@@ -1,0 +1,6 @@
+com\retailstore\inventory\Outfit.class
+com\retailstore\inventory\Tool.class
+com\retailstore\util\InputHandler.class
+com\retailstore\inventory\InventoryManager.class
+com\retailstore\Main.class
+com\retailstore\inventory\Product.class
